@@ -17,6 +17,8 @@ Site de présentation du projet personnel pour le module C122 (Programmation du 
 
 Le site est déployé automatiquement via GitHub Pages.
 
+**URL** : https://fallinov.github.io/esig-sfa-122-projet/
+
 ## Développement local
 
 ```bash
