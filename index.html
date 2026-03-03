@@ -1,0 +1,668 @@
+<!doctype html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <title>Projet Personnel – Module C122</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="description"
+          content="Référence apprenants : objectifs, consignes, jalons, évaluation et ressources pour le projet personnel JavaScript du module C122.">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="shortcut icon" type="image/x-icon" href="favicon.ico">
+    <link rel="apple-touch-icon" href="favicon.png">
+
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/icons.css">
+</head>
+<body id="top">
+<a class="skip-link" tabindex="1" href="#contenu">Aller au contenu</a>
+<!-- Contrôle CSS du menu (checkbox cachée) -->
+<input type="checkbox" id="nav-toggle" class="nav-toggle" tabindex="-1" aria-hidden="true">
+<label for="nav-toggle" class="nav-toggle-label" aria-label="Ouvrir le menu" aria-hidden="true">Ouvrir le menu</label>
+
+
+<!-- Header principal (sorti de main-wrapper) -->
+<header class="main-header">
+    <div class="header-content">
+        <div class="header-logo">
+            <a href="#top" class="logo-link">
+                <img src="img/divcom-logo.png" alt="Logo ESIG" class="logo-icon">
+                <div class="logo-text">
+                    <div class="logo-title">Projet Personnel</div>
+                    <p class="logo-subtitle">ESIG - Module C122</p>
+                </div>
+            </a>
+        </div>
+        <button type="button" class="burger-menu" aria-controls="sidebar-nav" aria-label="Ouvrir le menu"
+                aria-expanded="false">
+            <span class="burger-line"></span>
+            <span class="burger-line"></span>
+            <span class="burger-line"></span>
+        </button>
+    </div>
+</header>
+
+<!-- Menu vertical sticky (après le header) -->
+<nav id="sidebar-nav" class="sidebar-nav" aria-label="Navigation des sections">
+    <div class="sidebar-content">
+        <ul class="sidebar-menu">
+            <li><a href="#concept" class="sidebar-link" data-section="concept" data-tooltip="Concept"><i
+                    data-lucide="lightbulb"></i> <span class="link-text">Concept</span></a></li>
+            <li><a href="#objectifs" class="sidebar-link" data-section="objectifs" data-tooltip="Objectifs"><i
+                    data-lucide="target"></i> <span class="link-text">Objectifs</span></a></li>
+            <li><a href="#a-rendre" class="sidebar-link" data-section="a-rendre" data-tooltip="À rendre"><i
+                    data-lucide="clipboard-list"></i> <span class="link-text">À rendre</span></a></li>
+            <li><a href="#exigences" class="sidebar-link" data-section="exigences" data-tooltip="Exigences"><i
+                    data-lucide="check-circle"></i> <span class="link-text">Exigences</span></a></li>
+            <li><a href="#planification" class="sidebar-link" data-section="planification" data-tooltip="Planification"><i
+                    data-lucide="calendar"></i> <span class="link-text">Planification</span></a></li>
+            <li><a href="#evaluation" class="sidebar-link" data-section="evaluation" data-tooltip="Évaluation"><i
+                    data-lucide="search"></i> <span class="link-text">Évaluation</span></a></li>
+            <li><a href="#support" class="sidebar-link" data-section="support" data-tooltip="Support & IA"><i
+                    data-lucide="message-circle"></i> <span class="link-text">Support & IA</span></a></li>
+            <li><a href="#checklist" class="sidebar-link" data-section="checklist" data-tooltip="Checklist"><i
+                    data-lucide="check-square"></i> <span class="link-text">Checklist</span></a></li>
+            <li class="sidebar-close-item"><a href="#" class="sidebar-link" data-close-menu="true"><i
+                    data-lucide="x"></i> <span class="link-text">Fermer le menu</span></a></li>
+        </ul>
+    </div>
+</nav>
+
+<!-- Wrapper principal qui contient tout le contenu -->
+<div class="main-wrapper">
+
+    <main id="contenu" class="container">
+        <!-- ============================================================
+             SECTION 1 — HERO
+             ============================================================ -->
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="section-content">
+                <h1 id="hero-title" class="hero-title">
+                    Projet Personnel<br>
+                    <span class="highlight">JavaScript</span>
+                </h1>
+
+                <ul class="hero-info">
+                    <li class="manual-icons">
+                        <i data-lucide="code"></i>
+                        Projet <strong>20 pts</strong>
+                    </li>
+                    <li class="manual-icons">
+                        <i data-lucide="graduation-cap"></i>
+                        Examen écrit <strong>20 pts</strong>
+                    </li>
+                    <li class="manual-icons">
+                        <i data-lucide="clock"></i>
+                        <strong>~8 semaines</strong>
+                    </li>
+                    <li class="manual-icons">
+                        <i data-lucide="calendar-check"></i>
+                        Rendu : <strong>7 juin 23h59</strong>
+                    </li>
+                </ul>
+
+                <div class="hero-tasks">
+                    <h2>Ta mission</h2>
+                    <ul>
+                        <li class="manual-icons">
+                            <i data-lucide="eye"></i>
+                            <strong>Afficher</strong> dynamiquement une liste de ressources
+                        </li>
+                        <li class="manual-icons">
+                            <i data-lucide="arrow-up-down"></i>
+                            <strong>Trier</strong> par différents critères
+                        </li>
+                        <li class="manual-icons">
+                            <i data-lucide="search"></i>
+                            <strong>Chercher</strong> en temps réel
+                        </li>
+                        <li class="manual-icons">
+                            <i data-lucide="plus-circle"></i>
+                            <strong>Ajouter</strong> via un formulaire
+                        </li>
+                        <li class="manual-icons">
+                            <i data-lucide="trash-2"></i>
+                            <strong>Supprimer</strong> des éléments
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="hero-actions">
+                    <a href="#exigences" class="btn btn-primary">
+                        Voir les exigences
+                    </a>
+                    <a href="#evaluation" class="btn btn-secondary">
+                        Évaluation
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             SECTION 2 — CONCEPT
+             ============================================================ -->
+        <section id="concept" class="section-bg-primary">
+            <div class="section-content">
+                <h2 class="section-title">Concept du projet</h2>
+
+                <div class="grid cols-2">
+                    <article>
+                        <h3>Le principe</h3>
+                        <p>Créer un <strong>site web en HTML, CSS et JavaScript</strong> pour gérer une ressource de ton choix. Les données sont stockées dans un <strong>tableau d'objets JavaScript</strong> directement dans ton code (pas d'API externe).</p>
+                        <p>Le site doit permettre d'<strong>afficher</strong>, <strong>trier</strong>, <strong>rechercher</strong>, <strong>ajouter</strong> et <strong>supprimer</strong> des éléments de ta collection.</p>
+                    </article>
+                    <article>
+                        <h3>Exemples de ressources</h3>
+                        <ul>
+                            <li>Pokémons, films, séries TV</li>
+                            <li>Légumes, recettes de cuisine</li>
+                            <li>Jeux vidéo, livres, albums</li>
+                            <li>Voitures, sneakers, plantes</li>
+                            <li>Pays, villes, monuments</li>
+                            <li>... tout ce qui te passionne !</li>
+                        </ul>
+                        <p><strong>Validation obligatoire</strong> du choix par l'enseignant avant le <strong>25 mars</strong>.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             SECTION 3 — OBJECTIFS
+             ============================================================ -->
+        <section id="objectifs" class="section-bg-secondary">
+            <div class="section-content">
+                <h2 class="section-title">Objectifs</h2>
+                <div class="grid cols-3">
+                    <div class="livrable-card">
+                        <div class="livrable-icon">
+                            <i data-lucide="layers" class="icon icon-xl"></i>
+                        </div>
+                        <h3>Manipulation du DOM</h3>
+                        <p>Créer, modifier et supprimer des éléments HTML dynamiquement avec <strong>createElement</strong>, <strong>querySelector</strong> et <strong>innerHTML</strong></p>
+                    </div>
+                    <div class="livrable-card">
+                        <div class="livrable-icon">
+                            <i data-lucide="settings" class="icon icon-xl"></i>
+                        </div>
+                        <h3>Gestion des événements</h3>
+                        <p>Réagir aux actions utilisateur avec <strong>addEventListener</strong> : clics, saisie, soumission de formulaires</p>
+                    </div>
+                    <div class="livrable-card">
+                        <div class="livrable-icon">
+                            <i data-lucide="database" class="icon icon-xl"></i>
+                        </div>
+                        <h3>Manipulation de données</h3>
+                        <p>Travailler avec des <strong>tableaux d'objets</strong> : filter, sort, find, splice</p>
+                    </div>
+                    <div class="livrable-card">
+                        <div class="livrable-icon">
+                            <i data-lucide="component" class="icon icon-xl"></i>
+                        </div>
+                        <h3>Formulaires dynamiques</h3>
+                        <p>Créer des formulaires avec <strong>validation</strong> et ajout de données en temps réel</p>
+                    </div>
+                    <div class="livrable-card">
+                        <div class="livrable-icon">
+                            <i data-lucide="search" class="icon icon-xl"></i>
+                        </div>
+                        <h3>Recherche et tri</h3>
+                        <p>Implémenter un <strong>filtrage en temps réel</strong> et un tri multi-critères</p>
+                    </div>
+                    <div class="livrable-card">
+                        <div class="livrable-icon">
+                            <i data-lucide="brain" class="icon icon-xl"></i>
+                        </div>
+                        <h3>Code propre et structuré</h3>
+                        <p>Nommage clair, <strong>commentaires pertinents</strong>, fonctions bien découpées, code organisé</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             SECTION 4 — À RENDRE
+             ============================================================ -->
+        <section id="a-rendre" class="section-bg-primary">
+            <div class="section-content">
+                <h2 class="section-title">À rendre</h2>
+                <div class="grid cols-2">
+                    <article>
+                        <h3>Projet en ligne</h3>
+                        <p>Ton projet doit être <strong>accessible en ligne</strong> via <strong>GitHub Pages</strong> ou <strong>Vercel</strong>.</p>
+                        <p>Arborescence type :</p>
+                        <pre><code>mon-projet/
+├── css/style.css
+├── js/script.js
+├── img/
+├── index.html
+└── README.md</code></pre>
+                    </article>
+                    <article>
+                        <h3>README.md obligatoire</h3>
+                        <ul>
+                            <li>Description du projet</li>
+                            <li>Fonctionnalités implémentées</li>
+                            <li>Ressource choisie (avec justification)</li>
+                            <li>Captures d'écran du résultat</li>
+                            <li>Section <strong>transparence IA</strong> : outils utilisés, prompts, ce que tu as appris vs. généré</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             SECTION 5 — EXIGENCES TECHNIQUES
+             ============================================================ -->
+        <section id="exigences" class="section-bg-secondary">
+            <div class="section-content">
+                <h2 class="section-title">Exigences techniques</h2>
+
+                <div class="grid cols-3">
+                    <article>
+                        <h3>HTML5</h3>
+                        <ul>
+                            <li>Structure sémantique : <strong>header, nav, main, footer</strong></li>
+                            <li>Formulaire avec <strong>labels</strong> associés</li>
+                            <li>Attributs <strong>alt</strong> sur les images</li>
+                        </ul>
+                    </article>
+                    <article>
+                        <h3>CSS</h3>
+                        <ul>
+                            <li><strong>Variables CSS</strong> pour les couleurs</li>
+                            <li><strong>Flexbox</strong> ou <strong>Grid</strong> pour la mise en page</li>
+                            <li><strong>Responsive</strong> : minimum 2 media queries</li>
+                            <li>Pseudo-classes <strong>:hover</strong> et <strong>:focus</strong></li>
+                        </ul>
+                    </article>
+                    <article>
+                        <h3>JavaScript</h3>
+                        <ul>
+                            <li><strong>Tableau d'objets</strong> comme source de données</li>
+                            <li>Fonctions de <strong>rendu DOM</strong> (createElement / innerHTML)</li>
+                            <li><strong>addEventListener</strong> pour les interactions</li>
+                            <li>Manipulation de tableaux : <strong>filter, sort, splice</strong></li>
+                        </ul>
+                    </article>
+                </div>
+
+                <h3 class="section-title" style="margin-top: var(--spacing-2xl);">Fonctionnalités</h3>
+                <div class="grid cols-2">
+                    <article>
+                        <h3>Obligatoires</h3>
+                        <ul>
+                            <li><i data-lucide="eye" class="icon icon-sm"></i> Affichage dynamique de la liste</li>
+                            <li><i data-lucide="arrow-up-down" class="icon icon-sm"></i> Tri par différents critères</li>
+                            <li><i data-lucide="search" class="icon icon-sm"></i> Recherche en temps réel</li>
+                            <li><i data-lucide="plus-circle" class="icon icon-sm"></i> Ajout via formulaire</li>
+                            <li><i data-lucide="trash-2" class="icon icon-sm"></i> Suppression d'éléments</li>
+                        </ul>
+                    </article>
+                    <article>
+                        <h3>Optionnelles <span class="badge-bonus">+bonus</span></h3>
+                        <ul>
+                            <li><i data-lucide="pencil" class="icon icon-sm"></i> Modification d'une ressource existante <span class="badge-bonus">+1 pt</span></li>
+                            <li><i data-lucide="filter" class="icon icon-sm"></i> Filtrage par catégorie (select / dropdown) <span class="badge-bonus">+1 pt</span></li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             SECTION 6 — PLANIFICATION
+             ============================================================ -->
+        <section id="planification" class="section-bg-primary">
+            <div class="section-content">
+                <h2 class="section-title">Planification</h2>
+
+                <ol class="timeline">
+                    <li class="timeline-item">
+                        <div class="timeline-marker"><i data-lucide="lightbulb" class="icon"></i></div>
+                        <span class="timeline-date">25 mars — S8</span>
+                        <div class="timeline-card">
+                            <h3>Choix de la ressource</h3>
+                            <ul>
+                                <li>Choisir et faire valider sa ressource par l'enseignant</li>
+                                <li>Réfléchir aux propriétés des objets (nom, type, image...)</li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li class="timeline-item">
+                        <div class="timeline-marker"><i data-lucide="code" class="icon"></i></div>
+                        <span class="timeline-date">1er avril — S9</span>
+                        <div class="timeline-card">
+                            <h3>Lancement</h3>
+                            <ul>
+                                <li>Structure HTML + CSS de base</li>
+                                <li>Tableau d'objets de test (5-10 éléments)</li>
+                                <li>Premier affichage statique</li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li class="timeline-item">
+                        <div class="timeline-marker"><i data-lucide="layers" class="icon"></i></div>
+                        <span class="timeline-date">22 avril — S10</span>
+                        <div class="timeline-card">
+                            <h3>Affichage dynamique + événements</h3>
+                            <ul>
+                                <li>Fonction de rendu DOM (génération des cartes/lignes)</li>
+                                <li>Premiers addEventListener</li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li class="timeline-item">
+                        <div class="timeline-marker"><i data-lucide="arrow-up-down" class="icon"></i></div>
+                        <span class="timeline-date">29 avril — S11</span>
+                        <div class="timeline-card">
+                            <h3>Tri + recherche</h3>
+                            <ul>
+                                <li>Tri multi-critères avec sort()</li>
+                                <li>Recherche en temps réel avec filter()</li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li class="timeline-item">
+                        <div class="timeline-marker"><i data-lucide="plus-circle" class="icon"></i></div>
+                        <span class="timeline-date">6 mai — S12</span>
+                        <div class="timeline-card">
+                            <h3>Ajout + suppression</h3>
+                            <ul>
+                                <li>Formulaire d'ajout avec validation</li>
+                                <li>Bouton de suppression sur chaque élément</li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li class="timeline-item">
+                        <div class="timeline-marker"><i data-lucide="sparkles" class="icon"></i></div>
+                        <span class="timeline-date">13 mai — S13</span>
+                        <div class="timeline-card">
+                            <h3>Finalisation</h3>
+                            <ul>
+                                <li>Responsive design (mobile + desktop)</li>
+                                <li>Bonus : modification, filtrage par catégorie</li>
+                                <li>Nettoyage du code et commentaires</li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li class="timeline-item">
+                        <div class="timeline-marker"><i data-lucide="book" class="icon"></i></div>
+                        <span class="timeline-date">20 mai — S14</span>
+                        <div class="timeline-card">
+                            <h3>Révisions</h3>
+                            <ul>
+                                <li>Préparation de l'examen écrit</li>
+                                <li>Révision de la théorie JavaScript</li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li class="timeline-item">
+                        <div class="timeline-marker"><i data-lucide="clipboard-pen" class="icon"></i></div>
+                        <span class="timeline-date">27 mai — S15</span>
+                        <div class="timeline-card">
+                            <h3>Examen blanc</h3>
+                            <ul>
+                                <li>Simulation de l'examen écrit en conditions réelles</li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li class="timeline-item">
+                        <div class="timeline-marker"><i data-lucide="calendar-check" class="icon"></i></div>
+                        <span class="timeline-date">7 juin — 23h59</span>
+                        <div class="timeline-card">
+                            <h3>Rendu final du projet</h3>
+                            <ul>
+                                <li>Projet déployé en ligne (GitHub Pages / Vercel)</li>
+                                <li>README.md complet</li>
+                                <li>Code propre et commenté</li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li class="timeline-item">
+                        <div class="timeline-marker"><i data-lucide="graduation-cap" class="icon"></i></div>
+                        <span class="timeline-date">9 juin</span>
+                        <div class="timeline-card">
+                            <h3>Examen de module (écrit)</h3>
+                            <ul>
+                                <li>Durée : 30 minutes</li>
+                                <li>QCM, appariement, code à trous, détection d'erreurs</li>
+                            </ul>
+                        </div>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             SECTION 7 — ÉVALUATION
+             ============================================================ -->
+        <section id="evaluation" class="section-bg-secondary">
+            <div class="section-content">
+                <h2 class="section-title">Évaluation</h2>
+
+                <div class="grid cols-2">
+                    <article>
+                        <h3>Projet (20 pts)</h3>
+                        <div class="table-responsive" tabindex="0" role="region" aria-label="Grille d'évaluation du projet">
+                            <table class="evaluation-table">
+                                <thead>
+                                <tr>
+                                    <th>Critère</th>
+                                    <th>Pts</th>
+                                </tr>
+                                </thead>
+                                <tbody>
+                                <tr><td colspan="2"><strong>Fonctionnalités</strong></td></tr>
+                                <tr><td>Affichage liste de ressources</td><td>2</td></tr>
+                                <tr><td>Tri par différents critères</td><td>2</td></tr>
+                                <tr><td>Recherche en temps réel</td><td>2</td></tr>
+                                <tr><td>Ajout via formulaire</td><td>2</td></tr>
+                                <tr><td>Suppression</td><td>2</td></tr>
+                                <tr><td colspan="2"><strong>Code & Architecture</strong></td></tr>
+                                <tr><td>Structure fichiers propre</td><td>1</td></tr>
+                                <tr><td>HTML sémantique + CSS organisé</td><td>2</td></tr>
+                                <tr><td>JS propre (nommage, fonctions, commentaires)</td><td>2</td></tr>
+                                <tr><td>Responsive (mobile + desktop)</td><td>1</td></tr>
+                                <tr><td>README complet</td><td>1</td></tr>
+                                <tr><td colspan="2"><strong>UX / Design</strong></td></tr>
+                                <tr><td>Interface cohérente et soignée</td><td>2</td></tr>
+                                <tr><td>Feedback utilisateur (confirmations, messages)</td><td>1</td></tr>
+                                <tr><td colspan="2"><strong>Bonus</strong></td></tr>
+                                <tr><td>Modification de ressource</td><td>+1</td></tr>
+                                <tr><td>Filtrage par catégorie</td><td>+1</td></tr>
+                                <tr><td><strong>Total</strong></td><td><strong>20 (+2)</strong></td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </article>
+                    <article>
+                        <h3>Examen écrit (20 pts)</h3>
+                        <p>L'examen de module porte sur la <strong>théorie JavaScript</strong> vue en cours.</p>
+                        <ul>
+                            <li><strong>Format</strong> : QCM + appariement + code à trous + détection d'erreurs</li>
+                            <li><strong>Durée</strong> : 30 minutes</li>
+                            <li><strong>Date</strong> : 9 juin 2026</li>
+                        </ul>
+                        <h4>Matière couverte</h4>
+                        <ul>
+                            <li>Variables, types de données</li>
+                            <li>Conditions et boucles</li>
+                            <li>Fonctions</li>
+                            <li>Tableaux et objets</li>
+                            <li>Manipulation du DOM</li>
+                            <li>Événements (addEventListener)</li>
+                        </ul>
+                        <p>Un <strong>examen blanc</strong> sera réalisé en classe la semaine du 27 mai.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             SECTION 8 — SUPPORT & IA
+             ============================================================ -->
+        <section id="support" class="section-bg-primary">
+            <div class="section-content">
+                <h2 class="section-title">Support & IA</h2>
+
+                <div class="grid cols-2">
+                    <article>
+                        <h3>Aide disponible</h3>
+                        <ul>
+                            <li><strong>En classe</strong> : questions à l'enseignant pendant les séances</li>
+                            <li><strong>devjs.ch</strong> : documentation et exercices</li>
+                            <li><strong>MDN Web Docs</strong> : référence JavaScript officielle</li>
+                        </ul>
+                    </article>
+                    <article>
+                        <h3>Utilisation de l'IA</h3>
+                        <p>L'IA (ChatGPT, Claude, Copilot...) est <strong>autorisée</strong> sous conditions :</p>
+                        <ul>
+                            <li>Tu dois comprendre <strong>100%</strong> du code que tu rends</li>
+                            <li>Tu dois pouvoir <strong>expliquer</strong> chaque ligne</li>
+                            <li>Section <strong>transparence IA</strong> obligatoire dans le README</li>
+                            <li>L'examen écrit vérifiera ta compréhension réelle</li>
+                        </ul>
+                        <p><strong>Copier sans comprendre = 0 points.</strong></p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             SECTION 9 — CHECKLIST AUTO-ÉVALUATION
+             ============================================================ -->
+        <section id="checklist" class="section-bg-secondary">
+            <div class="section-content">
+                <h2 class="section-title">Checklist d'auto-évaluation</h2>
+                <p style="text-align:center;margin-bottom:var(--spacing-lg);">Coche chaque item au fur et à mesure. Ta progression est sauvegardée automatiquement.</p>
+
+                <!-- Barre de progression -->
+                <div class="progress-bar" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100" aria-label="Progression de la checklist">
+                    <div class="progress-fill" id="progress-fill"></div>
+                </div>
+                <p class="progress-text" id="progress-text">0% complété</p>
+
+                <div class="grid cols-2">
+                    <!-- Fonctionnalités -->
+                    <div class="card checklist-group">
+                        <h3>Fonctionnalités</h3>
+                        <ul class="checklist">
+                            <li class="checklist-item">
+                                <input type="checkbox" id="check-display" class="checklist-checkbox">
+                                <label for="check-display">Affichage dynamique de la liste</label>
+                            </li>
+                            <li class="checklist-item">
+                                <input type="checkbox" id="check-sort" class="checklist-checkbox">
+                                <label for="check-sort">Tri par différents critères</label>
+                            </li>
+                            <li class="checklist-item">
+                                <input type="checkbox" id="check-search" class="checklist-checkbox">
+                                <label for="check-search">Recherche en temps réel</label>
+                            </li>
+                            <li class="checklist-item">
+                                <input type="checkbox" id="check-add" class="checklist-checkbox">
+                                <label for="check-add">Ajout via formulaire</label>
+                            </li>
+                            <li class="checklist-item">
+                                <input type="checkbox" id="check-delete" class="checklist-checkbox">
+                                <label for="check-delete">Suppression d'éléments</label>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Code -->
+                    <div class="card checklist-group">
+                        <h3>Code</h3>
+                        <ul class="checklist">
+                            <li class="checklist-item">
+                                <input type="checkbox" id="check-structure" class="checklist-checkbox">
+                                <label for="check-structure">Structure de fichiers propre (css/, js/, img/)</label>
+                            </li>
+                            <li class="checklist-item">
+                                <input type="checkbox" id="check-html" class="checklist-checkbox">
+                                <label for="check-html">HTML sémantique (header, nav, main, footer)</label>
+                            </li>
+                            <li class="checklist-item">
+                                <input type="checkbox" id="check-css-vars" class="checklist-checkbox">
+                                <label for="check-css-vars">Variables CSS pour les couleurs</label>
+                            </li>
+                            <li class="checklist-item">
+                                <input type="checkbox" id="check-js-clean" class="checklist-checkbox">
+                                <label for="check-js-clean">JS propre : nommage clair, fonctions découpées</label>
+                            </li>
+                            <li class="checklist-item">
+                                <input type="checkbox" id="check-responsive" class="checklist-checkbox">
+                                <label for="check-responsive">Responsive (≥ 2 media queries)</label>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Qualité -->
+                    <div class="card checklist-group">
+                        <h3>Qualité</h3>
+                        <ul class="checklist">
+                            <li class="checklist-item">
+                                <input type="checkbox" id="check-readme" class="checklist-checkbox">
+                                <label for="check-readme">README.md complet</label>
+                            </li>
+                            <li class="checklist-item">
+                                <input type="checkbox" id="check-comments" class="checklist-checkbox">
+                                <label for="check-comments">Commentaires pertinents dans le code</label>
+                            </li>
+                            <li class="checklist-item">
+                                <input type="checkbox" id="check-gitignore" class="checklist-checkbox">
+                                <label for="check-gitignore">.gitignore présent</label>
+                            </li>
+                            <li class="checklist-item">
+                                <input type="checkbox" id="check-console" class="checklist-checkbox">
+                                <label for="check-console">Console propre (pas d'erreurs, pas de console.log)</label>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Préparation -->
+                    <div class="card checklist-group">
+                        <h3>Préparation</h3>
+                        <ul class="checklist">
+                            <li class="checklist-item">
+                                <input type="checkbox" id="check-deployed" class="checklist-checkbox">
+                                <label for="check-deployed">Projet déployé en ligne</label>
+                            </li>
+                            <li class="checklist-item">
+                                <input type="checkbox" id="check-demo" class="checklist-checkbox">
+                                <label for="check-demo">Toutes les fonctionnalités testées</label>
+                            </li>
+                            <li class="checklist-item">
+                                <input type="checkbox" id="check-code-review" class="checklist-checkbox">
+                                <label for="check-code-review">Code relu une dernière fois</label>
+                            </li>
+                            <li class="checklist-item">
+                                <input type="checkbox" id="check-theory" class="checklist-checkbox">
+                                <label for="check-theory">Théorie JavaScript révisée pour l'examen</label>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="mini-footer">
+        <p>Module C122 — Programmation du client web — ESIG 2025-2026</p>
+        <p>Enseignant : Steve Fallet (SFA)</p>
+    </footer>
+
+</div><!-- /.main-wrapper -->
+
+<script src="js/lucide.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
